@@ -1,0 +1,58 @@
+# CMSIS-Toolbox project: STM32F407 power window controller
+project:
+  add-path:
+    - STM32CubeMX/STM32F407VGTx/STM32CubeMX/app
+    - STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal
+    - STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab
+    - STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/services
+    - STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/RTT
+    - STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/Config
+  components:
+    - component: ARM::CMSIS:CORE
+    - component: Device:CubeMX
+
+  output:
+    type:
+      - elf
+      - hex
+      - map
+
+  groups:
+    - group: App
+      files:
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/app/app_config.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/app/window_ctrl.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/app/window_ctrl.h
+    - group: BSW_MCAL
+      files:
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/adc.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/adc.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/button.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/button.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/dio.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/dio.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/encoder.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/encoder.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/motor.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/mcal/motor.h
+    - group: BSW_ECUAB
+      files:
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab/current_if.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab/current_if.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab/hall_if.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab/hall_if.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab/motor_if.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/ecuab/motor_if.h
+    - group: BSW_SERVICES
+      files:
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/services/diag.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/services/diag.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/services/os_if.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/bsw/services/os_if.h
+    - group: SEGGER_RTT
+      files:
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/RTT/SEGGER_RTT.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/RTT/SEGGER_RTT.h
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/RTT/SEGGER_RTT_printf.c
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/RTT/SEGGER_RTT_ASM_ARMv7M.S
+        - file: STM32CubeMX/STM32F407VGTx/STM32CubeMX/External_Lib/SEGGER_RTT/Config/SEGGER_RTT_Conf.h

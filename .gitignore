@@ -1,0 +1,33 @@
+# Build output
+build/
+out/
+tmp/
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Keil MDK user / debug files
+*.uvguix.*
+*.uvoptx.bak
+*.uvprojx.bak
+*.scvd
+JLinkLog.txt
+JLinkSettings.ini
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/STM32CubeMX/
+**/MDK-ARM/RTE/_*/
+
+# CMSIS-Toolbox generated files
+*.cbuild.yml
+*.cbuild-idx.yml
+*.cbuild-set.yml
+*.cbuild-run.yml
+
+# IDE
+.vscode/
+.idea/
